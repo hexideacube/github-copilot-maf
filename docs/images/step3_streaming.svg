@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="148" viewBox="0 0 960 148">
+  <defs>
+    <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#4a5568"/>
+    </marker>
+  </defs>
+  <rect width="960" height="148" fill="#f7f9fc" rx="6" ry="6"/>
+  <text x="20.0" y="25.0" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="22" fill="#1e3a8a">Step 3 - 스트리밍</text><rect x="299.5" y="50.0" width="82.0" height="50" rx="6" ry="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.75"/><text x="340.5" y="75.0" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="18" fill="#0d47a1">사용자</text><rect x="391.5" y="50.0" width="136.0" height="50" rx="6" ry="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.75"/><text x="459.5" y="75.0" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="18" fill="#1e3a8a">Copilot Agent</text><line x1="382.5" y1="75.0" x2="386.5" y2="75.0" stroke="#4a5568" stroke-width="1.75" marker-end="url(#arr)"/><rect x="537.5" y="50.0" width="123.0" height="50" rx="6" ry="6" fill="#fce4ec" stroke="#c2185b" stroke-width="1.75"/><text x="599.0" y="75.0" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="18" fill="#880e4f">실시간 출력</text><line x1="528.5" y1="75.0" x2="532.5" y2="75.0" stroke="#4a5568" stroke-width="1.75" marker-end="url(#arr)"/><text x="20.0" y="112.0" text-anchor="start" dominant-baseline="middle" font-family="sans-serif" font-size="16" fill="#4a5568">agent.run(..., stream=True)</text>
+</svg>
