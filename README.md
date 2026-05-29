@@ -1,6 +1,4 @@
-# agent-framework-github-copilot 예제
-
-Microsoft Agent Framework(MAF)과 GitHub Copilot 연동 샘플.
+# github copilot & agent framework 예제
 
 ## 설치
 
@@ -188,12 +186,6 @@ step1_hello_agent.py … step5_mcp.py
 scenario1_pr_review.py … scenario7_writer_reviewer.py
 config/scenario1.env  config/.env.example
 docs/generate_diagrams.py  docs/images/*.png
-```
-
-다이어그램 재생성:
-
-```bash
-python docs/generate_diagrams.py
 ```
 
 ## 요구 사항
