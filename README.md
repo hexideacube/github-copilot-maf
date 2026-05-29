@@ -1,6 +1,6 @@
 # agent-framework-github-copilot 예제
 
-GitHub Copilot과 Microsoft Agent Framework(MAF) 연동 샘플.
+Microsoft Agent Framework(MAF)과 GitHub Copilot 연동 샘플.
 
 ## 설치
 
@@ -8,7 +8,6 @@ GitHub Copilot과 Microsoft Agent Framework(MAF) 연동 샘플.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-
 gh auth login
 ```
 
